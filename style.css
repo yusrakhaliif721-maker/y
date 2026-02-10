@@ -1,0 +1,125 @@
+/* Background gradient */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  margin: 0;
+  padding: 20px;
+  color: #333;
+}
+
+/* Main container row layout */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Calculator panel */
+.calculator {
+  background: white;
+  padding: 25px 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  width: 300px;
+}
+
+/* Labels & inputs */
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 8px;
+  background-color: #4f46e5;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button:hover {
+  background-color: #3730a3;
+}
+
+/* Error */
+.error {
+  color: red;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+/* Outputs container (row) */
+.outputs {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 450px;
+}
+
+/* Result container row style */
+.result {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto; /* scroll if too many cards */
+  padding: 10px 0;
+  scroll-behavior: smooth;
+}
+
+.result-card {
+  flex: 0 0 auto;        /* prevent shrinking */
+  background: #dbeafe;   /* light blue */
+  padding: 12px;
+  border-radius: 8px;
+  min-width: 220px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+}
+
+
+/* History list inside card */
+.history {
+  display: flex;           /* Row layout */
+  overflow-x: auto;        /* Enable horizontal scroll if overflow */
+  gap: 10px;               /* Space between cards */
+  padding: 10px 0;
+  scroll-behavior: smooth;
+}
+
+.history-item {
+  flex: 0 0 auto;          /* Prevent shrinking, keep width */
+  background: #fff7ed;
+  padding: 12px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-width: 250px;        /* Width of each card */
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+.history-item button {
+  margin-top: 8px;
+  padding: 5px 8px;
+  background-color: #dc2626;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+}
+.history-item button:hover {
+  background-color: #b91c1c;
+}
